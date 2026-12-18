@@ -1,6 +1,12 @@
 # EasyAzure
 
+> **Top 10 finalist, Microsoft hackathon** · solo entry by [Robert Cook](https://www.linkedin.com/in/robert-cook-000398100/)
+
 An Azure drag-and-drop environment builder, discovery engine, data-path visualizer, and safe IaC deployment tool.
+
+**In one line:** EasyAzure maps your Azure estate, finds the routing faults (asymmetric paths, UDR, peering, firewall, NVA, Private Endpoint and DNS issues) with evidence, and lets a grounded AI assistant explain what is wrong and what to check next.
+
+<!-- TODO: add a screenshot or short GIF of the topology view and a routing finding here, e.g. ![EasyAzure topology](docs/images/topology.png) -->
 
 For a short, non-technical introduction, see the
 [EasyAzure day-to-day presentation](docs/easyazure-presentation.md).
@@ -109,8 +115,8 @@ easyazure/
 
 ```bash
 # Clone and bootstrap
-git clone https://github.com/your-org/easyazure
-cd easyazure
+git clone https://github.com/oodog/ezyazure
+cd ezyazure
 
 # Start backend
 cd src/backend
